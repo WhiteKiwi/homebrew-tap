@@ -5,6 +5,5 @@ updates:
     schedule:
       interval: weekly
     groups:
-      github-actions:
-        patterns:
-          - "*"
+      actions:
+        patterns: ["*"]
