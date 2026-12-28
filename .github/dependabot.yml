@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: github-actions
-    directory: "/"
+    directory: /
     schedule:
       interval: weekly
       day: monday
@@ -9,7 +9,6 @@ updates:
       timezone: Asia/Seoul
     groups:
       actions:
-        patterns: ["*"]
         update-types:
           - minor
           - patch
